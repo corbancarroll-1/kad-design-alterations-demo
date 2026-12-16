@@ -61,7 +61,8 @@
     }
     var watchers = new Map();
     items.forEach(function (el) {
-      var target = el.matches(".display .line") ? el.parentElement : el;
+      // Clipped items (headline lines, photo wipes) have no visible area, so watch their parent instead.
+      var target = el.matches(".display .line, .ph") ? el.parentElement : el;
       if (!watchers.has(target)) watchers.set(target, []);
       watchers.get(target).push(el);
     });

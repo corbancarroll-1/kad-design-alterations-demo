@@ -27,7 +27,7 @@ Motifs: scrolling tape measure, fabric swatch cards with pinked edges, torn-rece
 - Leatherwork wording and the "how it works" steps.
 
 ## Images
-No real photos yet: the hero is an SVG illustration (marked IMAGE SLOT). KAD's 12 listing photos are on BestProsInTown; add them as optimized WebP in `assets/img/` with alt text once downloaded.
+Real photos from KAD's public BestProsInTown listing (shop front room, lace garter, bolero), saved as WebP in `assets/img/` with alt text. Listing photos showing customers' faces were left out on purpose. The hero stays an SVG illustration.
 
 ## Before going live
 Wire the form to a real endpoint and validate on the server; add its host to `connect-src`/`form-action` in `_headers` and `vercel.json`. Security headers and strict CSP are already set.
