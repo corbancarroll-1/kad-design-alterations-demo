@@ -1,5 +1,7 @@
 # KAD Design Alterations: demo site (v1)
 
+Live demo: https://corbancarroll-1.github.io/kad-design-alterations-demo/
+
 Concept site for KAD Design Alterations, 1619 Williams Drive, Georgetown, TX 78628, (512) 868-5345.
 Plain HTML/CSS/JS, no build. Preview with `python3 -m http.server` in this folder.
 
@@ -31,3 +33,5 @@ Real photos from KAD's public BestProsInTown listing (shop front room, lace gart
 
 ## Before going live
 Wire the form to a real endpoint and validate on the server; add its host to `connect-src`/`form-action` in `_headers` and `vercel.json`. Security headers and strict CSP are already set.
+
+GitHub Pages ignores `_headers` and `vercel.json`, so on the demo only the `<meta>` CSP applies. Host on Netlify, Cloudflare Pages or Vercel for the full header set.
